@@ -1,0 +1,12 @@
+{
+  "name": "LitScope",
+  "version": "1.0.0-base",
+  "sources": [
+    "OpenAlex",
+    "Crossref",
+    "Tavily optional"
+  ],
+  "llm_optional": true,
+  "windows_ready": true,
+  "node_required": false
+}
